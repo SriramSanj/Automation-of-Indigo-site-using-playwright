@@ -14,14 +14,14 @@ public class IndigoPage {
 
     public void fullFlow() {
 
-        // ---------------- LOGIN ----------------
+//        // ---------------- LOGIN ----------------
         page.locator("#userNavBtn").click();
         page.waitForTimeout(2000);
 
         page.locator("a[title='Customer']").click(new Locator.ClickOptions().setForce(true));
 
         // MOBILE NUMBER
-        page.locator("#input-userInput").fill("9353554496");
+        page.locator("#input-userInput").fill("93535......");
 
         page.locator("button:has-text('Continue')")
                 .click(new Locator.ClickOptions().setForce(true));
@@ -34,7 +34,7 @@ public class IndigoPage {
         page.locator("#input-firstName").fill("Sanju");
         page.locator("#input-lastName").fill("Sriram");
         page.locator("#input-undefined").fill("20-11-2004");
-        page.locator("#input-email").fill("sriram.sanji.bly@gmail.com");
+        page.locator("#input-email").fill("yyy@gmail.com");
 
         page.getByRole(AriaRole.CHECKBOX,
                 new Page.GetByRoleOptions().setName("I agree to the Privacy Policy"))
@@ -100,8 +100,8 @@ public class IndigoPage {
   page.waitForSelector("#input-NewPassword");
 
   // fill password
-  page.locator("#input-NewPassword").fill("Sanji@04");
-  page.locator("#input-ConfirmNewPassword").fill("Sanji@04");
+  page.locator("#input-NewPassword").fill("Sanji!04");
+  page.locator("#input-ConfirmNewPassword").fill("Sanji!04");
 
   // click enroll
   Locator enrollBtn = page.locator("button:has-text('Enrol Now')");
@@ -214,12 +214,12 @@ page.mouse().wheel(0, 1500);
 
 // Fill MOBILE NUMBER (correct field only)
 page.locator("input[aria-label='Flyer’s primary mobile number']")
- .fill("9353554496");
+ .fill("9353......");
 
 System.out.println("--> Mobile entered");
 
 // Fill EMAIL
-page.locator("#input-email").fill("sriram.sanji.bly@gmail.com");
+page.locator("#input-email").fill("yyyyybly@gmail.com");
 
 System.out.println("--> Email entered");
 
